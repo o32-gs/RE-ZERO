@@ -1,0 +1,290 @@
+
+body {
+  height: 100vh;
+  width: 100vw;
+  display: block;
+  margin: 0;
+
+  background-image: url("images/corridor.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Make white sections transparent */
+.white {
+  background-color: transparent !important;
+}
+
+/* Top section */
+.top {
+  height: 14%;
+  width: 100%;
+}
+
+/* Bottom sections */
+.bottom {
+  height: 86%;
+  width: 100%;
+  display: flex;
+  background: transparent;
+}
+
+/* Specifies shape */
+.row {
+  height: 100%;
+  width: 50%;
+  display: block;
+  background: transparent;
+}
+
+.box {
+  height: 25%;
+  width: 30%;
+}
+
+/* Centers the images */
+.center-content {
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+
+#rem {
+  width: 185px;
+}
+
+#rem2 {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 185px;
+}
+
+#rem3 {
+  width: 20%;
+  position: absolute;
+  top: 0;
+  left: 40%;
+}
+img[onclick] {
+  cursor: pointer;
+}
+
+img[onclick]:hover {
+  opacity: 0.8;
+}
+#barusu {
+  cursor: pointer;
+}
+
+#barusu:hover {
+  opacity: 0.8;
+}
+/* Colors */
+.blue {
+  background-color: #0d38f8;
+}
+
+.pink {
+  background-color: #eb5674;
+}
+
+.yellow {
+  background-color: #fbee40;
+}
+
+.orange {
+  background-color: #fd5632;
+}
+
+.grey {
+  background-color: #d3d3d3;
+}
+
+.green {
+  background-color: #17b311;
+}
+
+/* Rui video */
+#rui-video {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  object-fit: cover;
+  z-index: 10;
+}
+
+/* Rui image screen */
+body.rui-screen {
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-color: black;
+}
+
+/* Tablet layout */
+@media (min-width: 601px) and (max-width: 800px) {
+  body {
+    margin: 0;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+  }
+
+  .top {
+    height: 15vh;
+  }
+
+  #rem,
+  #rem2 {
+    display: none;
+  }
+
+  #rem3 {
+    display: block;
+    width: 20%;
+    max-height: 100%;
+    object-fit: contain;
+    left: 40%;
+  }
+
+  .bottom {
+    height: 85vh;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .row {
+    height: 50%;
+    width: 100%;
+    min-height: 0;
+    box-sizing: border-box;
+  }
+
+  #standing-row {
+    order: 1;
+    display: flex !important;
+    justify-content: flex-end !important;
+    align-items: center;
+  }
+
+  #barusu {
+    margin-left: auto !important;
+    margin-right: 80px !important;
+    max-width: none;
+    max-height: 100%;
+  }
+
+  #kneeling-row {
+    order: 2;
+    display: flex !important;
+    justify-content: flex-start !important;
+    align-items: center;
+  }
+
+  #subaru {
+    margin-left: 10px !important;
+    max-width: none;
+    max-height: 100%;
+  }
+}
+
+/* Phone layout */
+@media (max-width: 600px) {
+  body {
+    margin: 0;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+  }
+
+  .top {
+    height: 15vh;
+    position: relative;
+  }
+
+  #rem3 {
+    display: block;
+    width: 20%;
+    max-height: 100%;
+    object-fit: contain;
+    position: absolute;
+    top: 0;
+    left: 40%;
+  }
+
+  .bottom {
+    height: 85vh;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .row {
+    height: 50%;
+    width: 100%;
+    min-height: 0;
+    box-sizing: border-box;
+  }
+
+  /* Standing Subaru */
+  #standing-row {
+    order: 1;
+    display: flex !important;
+    justify-content: flex-start !important;
+    align-items: center;
+  }
+
+  #barusu {
+    margin-left: 10px !important;
+    margin-right: auto !important;
+    max-height: 100%;
+    transform: scaleX(-1);
+  }
+
+  /* Kneeling Subaru */
+  #kneeling-row {
+    order: 2;
+    display: flex !important;
+    justify-content: flex-end !important;
+    align-items: center;
+  }
+
+  #subaru {
+    margin-right: 10px !important;
+    margin-left: auto !important;
+    max-height: 100%;
+    transform: scaleX(-1);
+  }
+
+  /* Rem pictures at bottom */
+  #rem,
+  #rem2 {
+    display: block;
+    position: fixed;
+    bottom: 0;
+    top: auto;
+    width: 25%;
+    max-height: 20vh;
+    object-fit: contain;
+    z-index: 5;
+  }
+
+  #rem {
+    left: 0;
+  }
+
+  #rem2 {
+    right: 0;
+  }
+}
+@media (min-width: 801px) {
+  #subaru {
+    max-height: 70vh;
+    max-width: 45vw;
+    object-fit: contain;
+  }
+}

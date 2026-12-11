@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="stylesheet" href="style.css" />
+
+    <title>RE:ZERO</title>
+  </head>
+
+  <body>
+    <div class="top white">
+      <img src="images/rem1.png" id="rem" onclick="playRemSound()" />
+      <img src="images/rem2.png" id="rem2" onclick="playHeroSound()" />
+      <img src="images/rezero.png" id="rem3" onclick="resetCharacters()" />
+    </div>
+
+    <div class="bottom">
+      <!-- Kneeling Subaru -->
+      <div class="row white center-content" id="kneeling-row">
+        <img
+          src="images/subaruknee.png"
+          id="subaru"
+          onclick="changePicture(); playSound();"
+        />
+      </div>
+
+      <!-- Standing Subaru -->
+      <div
+        class="row white center-content"
+        id="standing-row"
+        onclick="addText()"
+      >
+        <img src="images/standing.png" id="barusu" />
+      </div>
+    </div>
+
+    <!-- Rui video -->
+    <video id="rui-video" playsinline>
+      <source src="images/rui.mp4" type="video/mp4" />
+    </video>
+
+    <script src="script.js"></script>
+  </body>
+</html>
